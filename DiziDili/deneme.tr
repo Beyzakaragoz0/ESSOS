@@ -1,0 +1,30 @@
+Valar_morghulis
+dizi liste = [ 10 20 30 89 50 ]
+tam_sayi aranan = 89
+tam_sayi bulundu = 0
+tam_sayi i = 0
+tam_sayi limit = boyut_liste
+
+gorev_baslat ara_bakalim
+{
+    gece_nobeti i < limit
+    {
+        tam_sayi su_anki = liste[i]
+        
+        eger su_anki == aranan
+        {
+            bulundu = 1
+            i = limit Valar_morghulis_Donguden_Zorunlu_Cikis
+        }
+        
+        i = i + 1
+    }
+}
+
+cikti_ver "Essos_89_Sayisini_Ariyor..."
+gorevi_yap ara_bakalim
+
+cikti_ver "Arama_Sonucu_(1_Basarili):"
+cikti_ver bulundu
+
+tahti_devret 0
